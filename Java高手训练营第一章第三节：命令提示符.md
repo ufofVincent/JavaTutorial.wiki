@@ -49,6 +49,7 @@
 **示范：del <文件名>**
 
 此时，我在D盘根目录下有一个叫做“demo.txt”的文件：
+
 ![](http://i3.tietuku.com/954541b824aec535.jpg)
 
 输入“del demo.txt”,该文件被删除。

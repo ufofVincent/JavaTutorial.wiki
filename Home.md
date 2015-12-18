@@ -16,6 +16,7 @@
     * [第三节：命令提示符](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%B8%89%E8%8A%82%EF%BC%9A%E5%91%BD%E4%BB%A4%E6%8F%90%E7%A4%BA%E7%AC%A6)
     * [第四节：安装jdk、配置环境变量](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E5%9B%9B%E8%8A%82%EF%BC%9A%E5%AE%89%E8%A3%85jdk%EF%BC%8C%E9%85%8D%E7%BD%AE%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
     * [第五节：Hello, world程序](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%BA%94%E8%8A%82%EF%BC%9AHello,-world%E7%A8%8B%E5%BA%8F)
+    * [第六节：注释](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E5%85%AD%E8%8A%82%EF%BC%9A%E6%B3%A8%E9%87%8A)
 
 * 第二章：基本数据类型和运算
     * [第一节： 分隔符、标识符、命名方法、关键字](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9A%E5%88%86%E9%9A%94%E7%AC%A6%E3%80%81%E6%A0%87%E8%AF%86%E7%AC%A6%E3%80%81%E5%91%BD%E5%90%8D%E6%96%B9%E6%B3%95%E3%80%81%E5%85%B3%E9%94%AE%E5%AD%97)

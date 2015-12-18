@@ -107,6 +107,8 @@ javac后面要跟上.java的文件名，需要声明后缀名。
 
 回车之后，"hello, world"打印在了命令提示符上了！恭喜你，你的第一个Java程序完成了！
 
+![](http://i1.tietuku.com/3020e99044ff82d7.jpg)
+
 ### 本章小结：
 
 *     hello, world代表着正式开始学习一个计算机语言

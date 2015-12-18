@@ -19,7 +19,7 @@
 在Java中，单行注释通过“//”标记。引用上一章Hello world的例子：
 
 
-    class HelloWorld{                                 //定义类
+    class HelloWorld{                           //定义类
        public static void main(String[] args){  //定义主方法
            System.out.println("Hello, world");  //该语句打印了Hello, world该字符串
         }
@@ -35,7 +35,7 @@
     /*这是一个多行注释
     该程序用于输出hello world
     */
-    class HelloWorld{                                 //定义类
+    class HelloWorld{                           //定义类
        public static void main(String[] args){  //定义主方法
            System.out.println("Hello, world");  //该语句打印了Hello, world该字符串
         }

@@ -15,5 +15,6 @@
     * [第二节：如何学好Java](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%BA%8C%E8%8A%82%EF%BC%9A%E5%A6%82%E4%BD%95%E5%AD%A6%E5%A5%BDJava%E8%AF%AD%E8%A8%80)
     * [第三节：命令提示符](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%B8%89%E8%8A%82%EF%BC%9A%E5%91%BD%E4%BB%A4%E6%8F%90%E7%A4%BA%E7%AC%A6)
     * [第四节：安装jdk、配置环境变量](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E5%9B%9B%E8%8A%82%EF%BC%9A%E5%AE%89%E8%A3%85jdk%EF%BC%8C%E9%85%8D%E7%BD%AE%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
+    * [第五节：Hello, world程序](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%BA%94%E8%8A%82%EF%BC%9AHello,-world%E7%A8%8B%E5%BA%8F)
     
 

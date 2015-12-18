@@ -8,7 +8,7 @@
 
  
 ***
-第一篇：基础知识：
+第一篇：基础知识
 
 * 第一章：预热章
     * [第一节：Java的基本了解](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9AJava%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BA%86%E8%A7%A3)

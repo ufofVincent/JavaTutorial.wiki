@@ -22,5 +22,6 @@
     * [第一节：分隔符、标识符、命名方法、关键字](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9A%E5%88%86%E9%9A%94%E7%AC%A6%E3%80%81%E6%A0%87%E8%AF%86%E7%AC%A6%E3%80%81%E5%91%BD%E5%90%8D%E6%96%B9%E6%B3%95%E3%80%81%E5%85%B3%E9%94%AE%E5%AD%97)
     * [第二节：整数类型、浮点类型以及赋值运算](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%BA%8C%E8%8A%82%EF%BC%9A%E6%95%B4%E6%95%B0%E7%B1%BB%E5%9E%8B%E3%80%81%E6%B5%AE%E7%82%B9%E7%B1%BB%E5%9E%8B%E4%BB%A5%E5%8F%8A%E8%B5%8B%E5%80%BC%E8%BF%90%E7%AE%97)
     * [第三节：四则运算以及取余数](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%B8%89%E8%8A%82%EF%BC%9A%E5%9B%9B%E5%88%99%E8%BF%90%E7%AE%97%E5%8F%8A%E4%BB%A5%E5%8F%8A%E4%BD%99%E6%95%B0)
+    * [第四节：布尔类型](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E5%9B%9B%E8%8A%82%EF%BC%9A%E5%B8%83%E5%B0%94%E7%B1%BB%E5%9E%8B)
     
 

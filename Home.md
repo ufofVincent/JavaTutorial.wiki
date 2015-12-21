@@ -26,4 +26,5 @@
     * [第五节：数值比较和位运算](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%BA%94%E8%8A%82%EF%BC%9A%E6%95%B0%E5%80%BC%E6%AF%94%E8%BE%83%E5%92%8C%E4%BD%8D%E8%BF%90%E7%AE%97)
     * [第六节：自增自减](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E5%85%AD%E8%8A%82%EF%BC%9A%E8%87%AA%E5%A2%9E%E8%87%AA%E5%87%8F)
     * [第七节：扩展赋值运算符](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%B8%83%E8%8A%82%EF%BC%9A%E6%89%A9%E5%B1%95%E8%B5%8B%E5%80%BC%E8%BF%90%E7%AE%97)
+    * [第八节：字符char](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E5%85%AB%E8%8A%82%EF%BC%9A%E5%AD%97%E7%AC%A6char)
 

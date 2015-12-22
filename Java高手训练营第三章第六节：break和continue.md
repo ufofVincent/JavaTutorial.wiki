@@ -51,7 +51,11 @@ break和continue十分容易用。就是直接“break;”或者“continue;”�
 
 >     结果：
 
->     ![](http://i13.tietuku.com/714fe323fb47f734.png)
+>         Inner..0
+>         Inner..1
+>         Inner..2
+>         Inner..3
+>         Inner..4
 
 >     在这个程序中，仅打印了5次便终止了。这是因为在内部循环体循环5次之前，还没有满足y==5,。满足了之后，把外部的循环给终止了，所以仅仅打印了5次。
 

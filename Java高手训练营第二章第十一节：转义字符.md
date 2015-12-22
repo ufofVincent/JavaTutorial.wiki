@@ -55,7 +55,7 @@
     System.out.println("\"Hello, world\"");//合法
     System.out.println("\\Hello, world\\");//合法
 
-本章小结
+### 本章小结
 
 * 转义字符是指通过反斜杠\转变其下一个字符的意义
 * 有一些字符被转义有特殊的意义，大部分没有

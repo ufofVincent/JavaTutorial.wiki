@@ -1,4 +1,4 @@
-作者的话
+### 作者的话
 
 大家好，我是Java高手训练营的作者。本人十分爱好编程，学习Java近两年了，最近开始学习C++和C#。
 之所以开这么大的一个坑是有原因的。本人总是会在编程开发板块见到一些关于mods/插件的求助帖，然而许多的求助帖问的问题都十分低级。很显而易见是因为不会Java造成的。可以发现，许多人连Java的基础都没有打好，就开始学习mods/插件。这样的做法是不可行的。我开这个教程就是为了帮这些人。先把Java基础打好，然后再去学习mods/插件，这样学习肯定事半功倍。
@@ -8,9 +8,9 @@
 
  
 ***
-第一篇：基础知识
+## 第一篇：基础知识
 
-* 第一章：预热章
+* ### 第一章：预热章
     * [第一节：Java的基本了解](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9AJava%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BA%86%E8%A7%A3)
     * [第二节：如何学好Java](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%BA%8C%E8%8A%82%EF%BC%9A%E5%A6%82%E4%BD%95%E5%AD%A6%E5%A5%BDJava%E8%AF%AD%E8%A8%80)
     * [第三节：命令提示符](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%80%E7%AB%A0%E7%AC%AC%E4%B8%89%E8%8A%82%EF%BC%9A%E5%91%BD%E4%BB%A4%E6%8F%90%E7%A4%BA%E7%AC%A6)
@@ -27,4 +27,5 @@
     * [第六节：自增自减](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E5%85%AD%E8%8A%82%EF%BC%9A%E8%87%AA%E5%A2%9E%E8%87%AA%E5%87%8F)
     * [第七节：扩展赋值运算符](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%B8%83%E8%8A%82%EF%BC%9A%E6%89%A9%E5%B1%95%E8%B5%8B%E5%80%BC%E8%BF%90%E7%AE%97)
     * [第八节：字符char](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E5%85%AB%E8%8A%82%EF%BC%9A%E5%AD%97%E7%AC%A6char)
+    * [第九节：通过final修饰常量](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%8C%E7%AB%A0%E7%AC%AC%E4%B9%9D%E8%8A%82%EF%BC%9A%E9%80%9A%E8%BF%87final%E4%BF%AE%E9%A5%B0%E5%B8%B8%E4%BA%AE)
 

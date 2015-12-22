@@ -39,3 +39,4 @@
     * [第四节：while和do while](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E5%9B%9B%E8%8A%82%EF%BC%9Awhile%E5%92%8Cdo-while)
     * [第五节：for](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E4%BA%94%E8%8A%82%EF%BC%9Afor)
     * [第六节：break和continue](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E5%85%AD%E8%8A%82%EF%BC%9Abreak%E5%92%8Ccontinue)
+    * [第七节：无限循环](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E4%B8%83%E8%8A%82%EF%BC%9A%E6%97%A0%E9%99%90%E5%BE%AA%E7%8E%AF)

@@ -33,4 +33,5 @@
     * [ 附：运算符的优先级](https://github.com/ufofVincent/JavaTutorial/wiki/%E9%99%84%EF%BC%9A%E8%BF%90%E7%AE%97%E7%AC%A6%E7%9A%84%E4%BC%98%E5%85%88%E7%BA%A7)
 
 * ### 第三章：流程控制
+    * [第一节：if和else](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9Aif%E5%92%8Celse)
 

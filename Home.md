@@ -34,4 +34,4 @@
 
 * ### 第三章：流程控制
     * [第一节：if和else](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E4%B8%80%E8%8A%82%EF%BC%9Aif%E5%92%8Celse)
-
+    * [第二节：switch多分支语句](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%B8%89%E7%AB%A0%E7%AC%AC%E4%BA%8C%E8%8A%82%EF%BC%9Aswitch%E5%A4%9A%E5%88%86%E6%94%AF%E8%AF%AD%E5%8F%A5)

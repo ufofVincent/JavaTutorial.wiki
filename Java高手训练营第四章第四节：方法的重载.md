@@ -44,6 +44,30 @@ Java允许出现多个方法方法名一样但是参数不同的情况，这种�
         return x+y;
     }
 
+## 4.4.3 测试
+
+我们先定义两个方法。其中一个方法需要两个int参数；另一个需要两个double参数。打印两个数的乘积。
+
+    class MethodDemo {
+        public static void main(String[] agrs) {
+            getProduct(2,5);                                //使用int, int
+            getProduct(0.5,0.5);                            //使用double, double
+        }
+
+        static void getProduct(int num, int num2) {            //重载1：int, int
+            System.out.println(num * num2);
+        }
+
+        static void getProduct(double num, double num2) {    //重载2：double, double
+            System.out.println(num * num2);
+        }
+    }
+
+结果：
+
+![](http://i4.tietuku.com/1ae81e4154ef69f0.png)
+
+在这个程序当中，getProduct()方法有两个重载形式：int, int 和 double, double。因此，调用时可以选择使用哪个重载形式。
 
 ### 本章小结
 

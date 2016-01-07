@@ -34,6 +34,7 @@
 
 ![](http://i5.tietuku.com/1ffbe1716e67eb30.png)
 
+
 由于被声明为private的字段只能在本类中使用，PermissionDemo主类不能访问被private修饰的age和salary字段，所以报错。
 
 但是本类中就可以调用这两个私有字段：

@@ -31,7 +31,7 @@
 
 结果：
 
-![1](http://i5.tietuku.com/1ffbe1716e67eb30.png)
+![](http://i5.tietuku.com/1ffbe1716e67eb30.png)
 
 仅仅访问一个方法，就得要实例化一个实例。这样的做法实在有一些麻烦。
 
@@ -63,7 +63,7 @@
 
 结果：
 
-![2](http://i5.tietuku.com/087a88a649d0e9ad.png)
+![](http://i5.tietuku.com/087a88a649d0e9ad.png)
 
 在new Dog()后面直接加上.bark()访问bark方法。这样做不需要创建实例，所以可以节省栈内存中的空间。
 如果要访问多个方法，还是得要实例化对象。
@@ -82,7 +82,7 @@
     class AnonymousObjectDemo{
         public static void main(String[] args){
             MyClass mc = new MyClass();                //实例化
-            Demo.aMethod(mc);                        //传入实例
+            Demo.aMethod(mc);                          //传入实例
         }
     }
 
@@ -102,12 +102,12 @@
 
     class AnonymousObjectDemo{
         public static void main(String[] args){
-            Demo.aMethod(new MyClass());            //传入匿名对象
+            Demo.aMethod(new MyClass());                //传入匿名对象
         }
     }
 
     class Demo{
-        public static void aMethod(MyClass mc){        //创建静态方法，参数为MyClass对象
+        public static void aMethod(MyClass mc){         //创建静态方法，参数为MyClass对象
             System.out.println("Method runs");
         }
     }

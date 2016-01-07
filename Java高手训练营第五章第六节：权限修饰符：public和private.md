@@ -19,21 +19,20 @@
             h.name = "Adam";
             h.gender = "Man";
             h.age = 28;            //非法
-            h.salary = 7000;    //非法
+            h.salary = 7000;       //非法
         }
     }
 
     class Human{
-        public String name;     //公有字段name
-        public String gender;    //公有字段gender
-        private int age;        //私有字段age
-        private int salary;     //私有字段salary
+        public String name;        //公有字段name
+        public String gender;      //公有字段gender
+        private int age;           //私有字段age
+        private int salary;        //私有字段salary
     }
 
 结果：
 
 ![](http://i5.tietuku.com/1ffbe1716e67eb30.png)
-
 
 由于被声明为private的字段只能在本类中使用，PermissionDemo主类不能访问被private修饰的age和salary字段，所以报错。
 
@@ -78,7 +77,7 @@
 
 结果：
 
-![](http://i5.tietuku.com/476bc4aa68b9627b.png)
+![](http://i5.tietuku.com/13c96720b4c57c1e.png)
 
 ### 本章小结
 

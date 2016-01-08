@@ -32,11 +32,10 @@
 
 结果：
 
-`Exception in thread "main" java.lang.Error: Unresolved compilation problems:
-    The field Human.age is not visible
-    The field Human.salary is not visible
-
-    at PermissionDemo.main(MyClass.java:6)`
+    Exception in thread "main" java.lang.Error: Unresolved compilation problems:
+         The field Human.age is not visible
+         The field Human.salary is not visible
+         at PermissionDemo.main(MyClass.java:6)
 
 由于被声明为private的字段只能在本类中使用，PermissionDemo主类不能访问被private修饰的age和salary字段，所以报错。
 

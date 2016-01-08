@@ -59,3 +59,4 @@
     * [第五节：static静态](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E4%BA%94%E8%8A%82%EF%BC%9Astatic%E9%9D%99%E6%80%81)
     * [第六节：权限修饰符：public和private](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E5%85%AD%E8%8A%82%EF%BC%9A%E6%9D%83%E9%99%90%E4%BF%AE%E9%A5%B0%E7%AC%A6%EF%BC%9Apublic%E5%92%8Cprivate)
     * [第七节：匿名对象](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E4%B8%83%E8%8A%82%EF%BC%9A%E5%8C%BF%E5%90%8D%E5%AF%B9%E8%B1%A1)
+    * [第八节：面向对象三特点：封装](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E5%85%AB%E8%8A%82%EF%BC%9A%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E4%B8%89%E7%89%B9%E7%82%B9%EF%BC%9A%E5%B0%81%E8%A3%85)

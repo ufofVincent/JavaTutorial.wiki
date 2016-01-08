@@ -32,7 +32,11 @@
 
 结果：
 
-![](http://i5.tietuku.com/1ffbe1716e67eb30.png)
+  Exception in thread "main" java.lang.Error: Unresolved compilation problems: 
+	The field Human.age is not visible
+	The field Human.salary is not visible
+
+	at PermissionDemo.main(MyClass.java:6)
 
 由于被声明为private的字段只能在本类中使用，PermissionDemo主类不能访问被private修饰的age和salary字段，所以报错。
 
@@ -40,13 +44,13 @@
 
     class Human{
         public String name;     //公有字段name
-        public String gender;    //公有字段gender
+        public String gender;   //公有字段gender
         private int age;        //私有字段age
         private int salary;     //私有字段salary
        
         void introduce(){
             System.out.println("我的名字是"+name);
-            System.out.println("我"+age+"岁了");          //合法
+            System.out.println("我"+age+"岁了");         //合法
             System.out.println("我的工资是"+salary);     //合法
         }
     }
@@ -58,7 +62,7 @@
         public String name;
         private int salary;
         private void showSalary(){
-            sallary = 7000;
+            salary = 7000;
             System.out.println(salary);
         }
         public void showName(){
@@ -77,7 +81,10 @@
 
 结果：
 
-![](http://i5.tietuku.com/13c96720b4c57c1e.png)
+   Exception in thread "main" java.lang.Error: Unresolved compilation problem: 
+	The method showSalary() from the type Human is not visible
+
+	at PermissionDemo.main(MyClass.java:18)
 
 ### 本章小结
 

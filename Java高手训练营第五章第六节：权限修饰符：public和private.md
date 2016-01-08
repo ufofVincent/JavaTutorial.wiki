@@ -80,10 +80,9 @@
 
 结果：
 
-`   Exception in thread "main" java.lang.Error: Unresolved compilation problem: `
-	`The method showSalary() from the type Human is not visible`
-
-	`at PermissionDemo.main(MyClass.java:18)`
+    Exception in thread "main" java.lang.Error: Unresolved compilation problem: 
+	The method showSalary() from the type Human is not visible
+	at PermissionDemo.main(MyClass.java:18)
 
 ### 本章小结
 

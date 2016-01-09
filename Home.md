@@ -61,3 +61,4 @@
     * [第七节：匿名对象](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E4%B8%83%E8%8A%82%EF%BC%9A%E5%8C%BF%E5%90%8D%E5%AF%B9%E8%B1%A1)
     * [第八节：面向对象三特点：封装](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E5%85%AB%E8%8A%82%EF%BC%9A%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E4%B8%89%E7%89%B9%E7%82%B9%EF%BC%9A%E5%B0%81%E8%A3%85)
     * [第九节：this](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E4%B9%9D%E8%8A%82%EF%BC%9Athis)
+    * [第十节：构造方法](https://github.com/ufofVincent/JavaTutorial/wiki/Java%E9%AB%98%E6%89%8B%E8%AE%AD%E7%BB%83%E8%90%A5%E7%AC%AC%E4%BA%94%E7%AB%A0%E7%AC%AC%E5%8D%81%E8%8A%82%EF%BC%9A%E6%9E%84%E9%80%A0%E6%96%B9%E6%B3%95)
